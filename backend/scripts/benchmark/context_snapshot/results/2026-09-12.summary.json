@@ -1,0 +1,24 @@
+{
+  "isolated_handoff": {
+    "n": 7,
+    "artifact_correct": 8,
+    "clean_success": 7,
+    "observed_total_tokens": 105570,
+    "usage_complete": true,
+    "mean_total_tokens": 13197.125,
+    "mean_seconds": 32.73334966699986,
+    "median_seconds": 25.309243562995107,
+    "requests": 49
+  },
+  "snapshot": {
+    "n": 7,
+    "artifact_correct": 8,
+    "clean_success": 7,
+    "observed_total_tokens": 89214,
+    "usage_complete": true,
+    "mean_total_tokens": 11150.75,
+    "mean_seconds": 20.140418104128912,
+    "median_seconds": 13.929723041510442,
+    "requests": 41
+  }
+}

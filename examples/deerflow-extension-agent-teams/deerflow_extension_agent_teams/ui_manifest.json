@@ -1,0 +1,5 @@
+{
+  "schema_version": 0,
+  "entry": "static/index.mjs",
+  "files": ["static/index.mjs", "static/style.css"]
+}
